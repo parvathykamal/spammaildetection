@@ -1,0 +1,15 @@
+# Spam Email Classifier - Required Python Packages
+
+# Core Machine Learning
+scikit-learn>=1.4.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Natural Language Processing
+nltk>=3.8.0
+
+# Web Application
+streamlit>=1.28.0
+
+# Model Persistence
+pickle-mixin>=1.0.0
